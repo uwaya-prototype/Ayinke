@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description"
+        content="african food, African restaurant in Killarney, Nigerian food, jollof, buy african food in Killarney">
+    <meta name="keywords"
+        content="Jollof,restaurant,food,Semo,African shop, african food, Poundo Yam, best african restaurant">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order | Ayínkè</title>
+
+    <!-- Font-Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- FavIcon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon_io/favicon-16x16.png">
+
+    <!-- STYLESHEET -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <a href="index.html">
+            <h1 class="logo">Ayínkè</h1>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" name="nav-toggle">
+        <label for="nav-toggle" class="nav-toggle-label"><i class="fa-solid fa-bars"></i></label>
+        <nav>
+            <ul class="menu-link">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="order.html" class="active">Order</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="signup.html">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main">
+        <div class="page-heading">
+            <h1>Place Your Order</h1>
+            <p>Choose your meal and provide delivery details.</p>
+        </div>
+
+        <section class="order-page">
+            <div class="order-card">
+                <form action="confirm.html" method="GET" class="form-grid">
+                    <div class="input-group">
+                        <label for="order-name">Full Name</label>
+                        <input type="text" id="order-name" name="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="order-phone">Phone Number</label>
+                        <input type="tel" id="order-phone" name="phone" placeholder="Enter your phone number" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="order-email">Email Address</label>
+                        <input type="email" id="order-email" name="email" placeholder="Enter your email address" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="order-dish">Select Dish</label>
+                        <select id="order-dish" name="dish" required>
+                            <option value="">Choose a dish</option>
+                            <option value="party-jollof">Party Jollof Rice</option>
+                            <option value="spinach-efo">Spinach Efo Riro</option>
+                            <option value="ogbono-soup">Ogbono Soup</option>
+                            <option value="buka-stew">Obe Ata / Buka Stew</option>
+                            <option value="shrimp-fried-rice">Shrimp Fried Rice</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="order-quantity">Quantity</label>
+                        <input type="number" id="order-quantity" name="quantity" min="1" value="1" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Delivery Type</label>
+                        <div class="delivery-options">
+                            <label><input type="radio" name="delivery" value="delivery" checked> Delivery</label>
+                            <label><input type="radio" name="delivery" value="pickup"> Pickup</label>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="order-address">Address</label>
+                        <input type="text" id="order-address" name="address" placeholder="Enter delivery address" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="order-notes">Special Instructions</label>
+                        <textarea id="order-notes" name="notes" cols="30" rows="5"
+                            placeholder="Any special requests?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Submit Order</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <ul class="social-networks">
+            <li><a href="https://facebook.com" rel="noopener noreferrer" target="_blank"
+                    aria-label="Visit our Facebook page(opens in a new tab)"><i class="fa fa-brands fa-facebook"></i></a></li>
+            <li><a href="https://instagram.com" rel="noopener noreferrer" target="_blank"
+                    aria-label="Visit our Instagram page(opens in a new tab)"><i class="fa fa-brands fa-instagram"></i></a></li>
+            <li><a href="https://snapchat.com" rel="noopener noreferrer" target="_blank"
+                    aria-label="Visit our snapchat page(opens in a new tab)"><i class="fa fa-brands fa-snapchat"></i></a></li>
+        </ul>
+        <p>Made with <i class="fa fa-heart-pulse"></i> by Quduis Lateef</p>
+    </footer>
+</body>
+
+</html>
